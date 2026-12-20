@@ -59,7 +59,7 @@ End-to-end SVM pipeline behind a Streamlit form.
 </tr>
 </table>
 
-More: [stock price forecasting (ARIMA, Prophet, LSTM)](https://github.com/EmadAliEmad/Yahoo_Stock_Price_Prediction_with_deployment) · [Netflix & The Office analysis](https://github.com/EmadAliEmad/Investigating-Netflix-Movies-and-Guest-Stars-in-The-Office) · [mental health survey analysis](https://github.com/EmadAliEmad/Attitudes-towards-Mental-Health) · [image processing](https://github.com/EmadAliEmad/Image-Processing-)
+More: [stock price forecasting (SARIMAX + Streamlit)](https://github.com/EmadAliEmad/Yahoo_Stock_Price_Prediction_with_deployment) · [Netflix & The Office analysis](https://github.com/EmadAliEmad/Investigating-Netflix-Movies-and-Guest-Stars-in-The-Office) · [mental health survey analysis](https://github.com/EmadAliEmad/Attitudes-towards-Mental-Health) · [image processing](https://github.com/EmadAliEmad/Image-Processing-)
 
 ### 🛠️ Toolbox
 
