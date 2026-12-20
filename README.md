@@ -1,136 +1,105 @@
-# Hello, I'm Emad Ali 👋
+<h1 align="center">Hi, I'm Emad 👋</h1>
 
-ML Engineer | Data Scientist | AI Researcher | Data Analyst
+<p align="center">
+  <b>I teach AI, and I ship it.</b><br>
+  Teaching Assistant at the Egypt University of Informatics · MSc in AI at Ain Shams University · Cairo, Egypt
+</p>
 
-## Summary
+<p align="center">
+  <a href="https://emadaliemad.github.io/EmadAliEmad/"><img src="https://img.shields.io/badge/Portfolio-visit-F2C700?style=for-the-badge&logoColor=111" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/emad-ali-emad-886647199/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/emad3li"><img src="https://img.shields.io/badge/Kaggle-notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+</p>
 
-A passionate and results-driven Machine Learning Engineer and Data Scientist with a solid academic foundation in Artificial Intelligence, currently pursuing a Master's degree in AI at Ain Shams University. I hold a Bachelor's in Computer Science and AI from Helwan University and have gained hands-on experience through roles such as a Data Scientist Intern at CORELIA and AI Instructor at Digital Hub. My expertise spans machine learning, deep learning, LLMs, time series forecasting, NLP, and cloud computing (Azure, AWS). I’ve developed and deployed real-world solutions using Python, FastAPI, Docker, and Power BI. With a strong commitment to continuous learning, I actively contribute to the AI community, mentor junior learners, and thrive on building impactful, data-driven solutions. Fluent in both English and Arabic.
+---
 
+### 🧭 Right now
 
-## Portfolio
+- 👨‍🏫 **Teaching Assistant**, Faculty of Computing & Information Sciences, Egypt University of Informatics (Sep 2025 – now): AI labs, probability & statistics, entrepreneurship
+- 🎓 **MSc in Artificial Intelligence**, Ain Shams University (2025 – now): transformers and NLP for Egyptian Arabic
+- 💼 **Open to freelance work**: dashboards, data analysis, AI features and models behind an API
 
-[Explore My Kaggle Portfolio](https://www.kaggle.com/emad3li)
+### 🗺️ How I work: data in, a model in the middle, an answer out
 
-[Explore My Data Science Portfolio](https://www.datascienceportfol.io/emadaliemad375)
+| 1 · Data | 2 · Model | 3 · Ship |
+|---|---|---|
+| SQL, pandas, Power BI | PyTorch, TensorFlow, Hugging Face | FastAPI, Streamlit, Docker |
+| [Sales & forecast dashboard](https://github.com/EmadAliEmad/PowerBI-Sales-Performance-Forecast) | [BERT sentiment](https://github.com/EmadAliEmad/BERT-Fine_tuning-for-Movie-Sentiment-Analysis) | [Sentiment REST API](https://github.com/EmadAliEmad/BERT-Fine_tuning-for-Movie-Sentiment-Analysis) |
+| [Patient health analysis](https://github.com/EmadAliEmad/Patient-Health-Analysis) | [YOLOv8 helmet detection](https://github.com/EmadAliEmad/YOLO-Safety-Helmet-Detection) | [Heart disease web app](https://github.com/EmadAliEmad/Heart_Disease_Prediction_App) |
+| [Customer segmentation](https://github.com/EmadAliEmad/Customer-Segmentation-Analysis-using-K-means-Clustering-and-PCA) | [Wind fields from Sentinel-1 radar](https://github.com/EmadAliEmad/Graduation_Project) | [Port machine forecast API](https://github.com/EmadAliEmad/AGL-machine-operating-time-forecast) |
 
-## Experience
+### ⭐ Featured projects
 
-* **AI Instructor** – Digital Hub, Cairo, Egypt (June 2025 – Present)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/EmadAliEmad/BERT-Fine_tuning-for-Movie-Sentiment-Analysis"><img src="docs/img/bert-api.webp" alt="BERT sentiment API response"></a>
+<b>BERT sentiment API</b><br>
+Fine-tuned BERT on IMDB reviews and served it with FastAPI.<br>
+<code>accuracy ≈ 87%</code> <code>ROC AUC ≈ 0.94</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmadAliEmad/PowerBI-Sales-Performance-Forecast"><img src="docs/img/powerbi-sales.webp" alt="Power BI sales dashboard"></a>
+<b>Sales performance & forecast dashboard</b><br>
+Power BI + DAX: actual vs forecast by region, top products and customers.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/EmadAliEmad/YOLO-Safety-Helmet-Detection"><img src="docs/img/yolo-helmets.webp" alt="YOLOv8 helmet detections"></a>
+<b>Safety helmet detection</b><br>
+YOLOv8 fine-tuned on site photos.<br>
+<code>helmet mAP50 ≈ 0.96</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmadAliEmad/Heart_Disease_Prediction_App"><img src="docs/img/heart-app.webp" alt="Heart disease Streamlit app"></a>
+<b>Heart disease prediction app</b><br>
+End-to-end SVM pipeline behind a Streamlit form.
+</td>
+</tr>
+</table>
 
-  * Deliver foundational and advanced training sessions in Artificial Intelligence, including machine learning, NLP, and Python for beginners and intermediate learners.
-  * Design and prepare educational materials, hands-on exercises, and project-based learning to help students gain practical AI skills.
-  * Provide mentorship and technical guidance to trainees, supporting their growth in AI and programming.
-  * Collaborate with the academic team to improve curriculum and ensure high-quality learning experiences.
+More: [stock price forecasting (ARIMA, Prophet, LSTM)](https://github.com/EmadAliEmad/Yahoo_Stock_Price_Prediction_with_deployment) · [Netflix & The Office analysis](https://github.com/EmadAliEmad/Investigating-Netflix-Movies-and-Guest-Stars-in-The-Office) · [mental health survey analysis](https://github.com/EmadAliEmad/Attitudes-towards-Mental-Health) · [image processing](https://github.com/EmadAliEmad/Image-Processing-)
 
-* **Summer Intern** – AD VALUE, Qesm El Maadi, Cairo, Egypt (08-2025 – 09-2025)
+### 🛠️ Toolbox
 
-  * During this internship, I conducted comprehensive market and competitive analysis for key clients.
-  * My work involved identifying key market gaps in digital engagement and AI adoption.
-  * I developed strategic recommendations for implementing AI-powered solutions to improve customer satisfaction and gain a competitive edge.
-    
-* **Digital Egypt Builders Initiative (DEBI)** – Qesm El Zamalek, Cairo, Egypt (January 2024 – Present)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,docker,mysql,azure,aws,git,github,linux,vscode&perline=14" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Docker, MySQL, Azure, AWS, Git, GitHub, Linux, VS Code">
+</p>
 
-  * Participated in a comprehensive scholarship program on Data Science, Artificial Intelligence, and Cloud Computing.
-  * Completed industry-certified courses on Coursera, gained Microsoft Azure training, and engaged in practical projects.
-  * Gained applied experience through a Data Science internship at CORELIA, enhancing technical and business acumen.
+**Also:** Hugging Face Transformers · NLP (BERT, LSTM, RAG, prompt engineering) · time series (ARIMA, SARIMAX, Prophet) · Power BI & DAX · Streamlit · MLflow · Excel
 
+### 🧳 Path so far
 
-*   **Data Scientist Intern** - CORELIA, Cairo, Egypt (July 2024 - October 2024)
-    *   Gained hands-on experience in time series analysis and forecasting, deep learning, and applying advanced analytical techniques to solve complex real-world business challenges. Worked on multiple high-impact projects.
+| When | What |
+|---|---|
+| 2025 – now | Teaching Assistant, Egypt University of Informatics |
+| 2025 – now | MSc in AI, Ain Shams University |
+| Jun 2025 – Jun 2026 | AI Technical Instructor, Digital Hub (D-HUB) |
+| Aug 2025 | Summer Intern, AD VALUE: market analysis and AI adoption strategy |
+| Jul – Aug 2025 | AI/ML Trainee, Sprints x Microsoft Summer Camp |
+| Jan 2024 – Jun 2025 | DEBI scholarship (MCIT): Data Science, AI & Cloud |
+| Jul – Oct 2024 | Data Scientist Intern, CORELIA: time-series forecasting |
+| Nov 2023 – Jun 2024 | Code Reviewer, Remotasks: reviewed AI chatbot code |
+| 2019 – 2023 | BSc in CS & AI, Helwan University (graduation project: A+) |
 
+<details>
+<summary><b>📜 Certifications</b></summary>
 
-*   **Code Reviewer** - Remotasks, Freelance (Nov 2023 - Jun 2024)
-    *   I reviewed and trained AI chatbot models to improve their effectiveness and reliability by applying advanced analytical techniques
-      and machine learning best practices, contributing to the development of robust AI solutions that meet industry standards.
- 
-       
- 
+- [Deep Learning for NLP with Transformers](https://udemy-certificate.s3.amazonaws.com/pdf/UC-4834cf11-36e9-4def-aebf-bc6e1fdabb6e.pdf) – Udemy (2025)
+- Sprints x Microsoft AI & ML (2025)
+- [McKinsey Forward Program](https://www.credly.com/badges/f77e5a70-34f3-489f-bcf6-77514900d5b4/linked_in_profile) – McKinsey & Company (2024)
+- [Data Scientist Career Track](https://learn.365datascience.com/certificates/DD-CD54F93FC9/) – 365 Data Science (2024)
+- [Mathematics for ML & Data Science](https://www.coursera.org/account/accomplishments/certificate/9ZZBRGIGGCPH) – Coursera (2024)
+- [Generative AI with Large Language Models](https://www.coursera.org/account/accomplishments/certificate/1GQJF3CNAAUG) – Coursera (2024)
+- [Time Series with Python](https://www.datacamp.com/statement-of-accomplishment/track/504918) · [Associate Data Scientist in Python](https://www.datacamp.com/statement-of-accomplishment/track/484714) · [Data Analyst with Python](https://www.datacamp.com/statement-of-accomplishment/track/483832) – DataCamp (2024)
+- [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/certificate/PJRY8VGQHNHX) · [Machine Learning Specialization](https://www.coursera.org/account/accomplishments/certificate/AFBKPNHKV8YR) – Coursera (2023)
+- Power BI, Database Design, Data Analysis, Data-Driven Decision Making – EYouth (2025)
+- [Data Analysis Challenger Track](https://graduation.udacity.com/nd002) – Udacity (2022)
+- In progress: Microsoft Azure Data Scientist Associate (DP-100)
 
-## Top Projects
+</details>
 
-* **BERT Fine-tuning for Movie Sentiment Analysis**
+---
 
-  * Built and fine-tuned a BERT model for binary sentiment classification on IMDB movie reviews. The solution includes a modular NLP pipeline, robust evaluation, and a real-time inference API using FastAPI.
-  * **Skills Used:** BERT, Hugging Face Transformers, TensorFlow, Keras, FastAPI, Pydantic, Loguru, Plotly, REST API, NLP
-  * [GitHub Link](https://github.com/EmadAliEmad/BERT-Fine_tuning-for-Movie-Sentiment-Analysis)
-
-* **Patient Health Analysis**
-    *   A data analysis project using Power BI and SQL to conduct exploratory analysis on patient health data, identify disease trends, and create insightful dashboards.
-    *   **Skills Used:** SQL, MySQL Workbench, Microsoft Power BI
-    *   [GitHub Link](https://github.com/EmadAliEmad/Patient-Health-Analysis)
-
-* **Time Series Forecasting with Yahoo Stock Price**
-    *   Developed time series forecasting models using ARIMA, Prophet, and LSTM to predict Yahoo stock prices.
-        *  **Skills Used**: Time Series Analysis, Time Series Forecasting, Prophet, LSTM, ARIMA
-    *  [Deployment Demo](https://github.com/EmadAliEmad/Yahoo_Stock_Price_Prediction_with_deployment)
-
-* **Wind Field Estimation From Sentinel-1 Images Using Deep Learning CNN (Graduation Project)**
-    *  Developed a CNN-based model to extract features from SAR images and estimate wind fields, outperforming traditional methods.
-         *  **Skills Used**: Deep Learning, CNN, Computer Vision, Python
-    *   [GitHub Link](https://github.com/EmadAliEmad/Graduation_Project)
-
-* **Investigating Netflix Movies and Guest Stars in The Office**
-    *  Analyzed Netflix's growth and decline in average movie durations using Python and Pandas.
-         * **Skills Used**:  Python, Dictionaries & Pandas
-    * [GitHub Link](https://github.com/EmadAliEmad/Investigating-Netflix-Movies-and-Guest-Stars-in-The-Office)
-  
-* **AGL Machine Operating Time Forecasting**
-    * An application that forecasts the operating time of port terminal machines using time series forecasting.
-    * It provides a REST API to get the predictions and outputs an image with the graphs using Python, FastAPI, pandas, numpy, scikit-learn, matplotlib, and seaborn.
-    *  **Skills Used:** Python, FastAPI, Time Series Forecasting, Machine Learning, REST API, Data Visualization
-    *   [GitHub Link](https://github.com/EmadAliEmad/AGL-machine-operating-time-forecast)
-
-## Education
-
-* **Ain Shams University** – Master’s Degree (M.Sc.), Artificial Intelligence (Ongoing)
-
-  * Faculty of Computer and Information Sciences
-  * Focus Areas: Machine Learning, Deep Learning, Natural Language Processing, and Generative AI
-  * Expected Graduation: 2026
-
-*   **Helwan University** - Bachelor's degree, Computer Science and Artificial Intelligence (September 2019 - May 2023)
-    *  Grade: Very Good
-    *  Graduation Project: Wind field estimation from Sentinel-1 images using Deep Learning (Grade: A+)
-
-*   **WorldQuant University** - Applied Data Science Lab, Data science (January 2023)
-
-## Licenses & Certifications
-
-*   [Microsoft Azure Data Scientist Associate(DP-100)] - Microsoft Azure (On processing)
-*   [Deep Learning for Natural Language Processing with Transformers](https://udemy-certificate.s3.amazonaws.com/pdf/UC-4834cf11-36e9-4def-aebf-bc6e1fdabb6e.pdf)) - Udemy (May 2025)
-*   [McKinsey Forward Program](https://www.credly.com/badges/f77e5a70-34f3-489f-bcf6-77514900d5b4/linked_in_profile) - McKinsey & Company (Dec 2024)
-*   [Data Scientist Career Track](https://learn.365datascience.com/certificates/DD-CD54F93FC9/) - 365 Data Science (Nov 2024)
-*   [Mathematics for Machine Learning and Data Science Specialization](https://www.coursera.org/account/accomplishments/certificate/9ZZBRGIGGCPH) - Coursera (Nov 2024)
-*   [Generative AI with Large Language Models](https://www.coursera.org/account/accomplishments/certificate/1GQJF3CNAAUG) - Coursera (Sep 2024)
-*   [Time Series with Python Track](https://www.datacamp.com/statement-of-accomplishment/track/504918) - DataCamp (Aug 2024)
-*   [Associate Data Scientist in Python Track](https://www.datacamp.com/statement-of-accomplishment/track/484714) - DataCamp (Jun 2024)
-*   [Data Analyst with Python Track](https://www.datacamp.com/statement-of-accomplishment/track/483832) - DataCamp (Jun 2024)
-*   [Azure Fundamentals](https://www.datacamp.com/statement-of-accomplishment/track/469913) - DataCamp (May 2024)
-*   [Linux and Bash for Data Engineering](https://www.coursera.org/account/accomplishments/certificate/BU8SF6X59GEU) - Coursera (Jan 2024)
-*   [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/certificate/PJRY8VGQHNHX) - Coursera (Nov 2023)
-*    [IBM : What is Data Science](https://www.coursera.org/account/accomplishments/certificate/W5EA6EZ9927R) - Coursera (Mar 2023)
-*   [Machine Learning Specialization](https://www.coursera.org/account/accomplishments/certificate/AFBKPNHKV8YR) - Coursera (Feb 2023)
-*   [Machine Learning with Big Data](https://www.linkedin.com/in/emad-ali-emad-886647199/details/certifications/) - City of Scientific Research and Technological Applications SRTA-City (Feb 2023)
-*   [THE DATA ANALYSIS CHALLENGER TRACK](https://graduation.udacity.com/nd002) - Udacity (Aug 2022)
-
-## 🛠️ Skills
-
-* **Programming Languages:** Python, Java, C++, C
-* **Databases:** SQL, MySQL, Microsoft SQL Server
-* **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib, Seaborn, Power BI
-* **Machine Learning & AI:** Supervised & Unsupervised Learning, Deep Learning, RNN, LSTM, GRU, CNN, Attention Mechanisms, Time Series Forecasting, Statistical Models, Model Evaluation & Tuning
-* **NLP & LLMs:** Hugging Face Transformers, BERT, Tokenization, Text Classification, Prompt Engineering, RAG (Retrieval-Augmented Generation)
-* **Deployment & MLOps:** FastAPI, Docker, MLflow, RESTful APIs, Uvicorn, Git, GitHub Actions, CI/CD Pipelines
-* **Cloud Computing:** Microsoft Azure, AWS
-* **Tools & Technologies:** VS Code, Google Colab, Jupyter, Scikit-learn, TensorFlow, PyTorch, OpenCV
-* **Web & Scripting:** HTML, CSS, Bash, JSON, YAML
-* **Other:** Algorithms & Data Structures, Big Data, Data Mining, Data Modeling, Software Engineering Best Practices
-* **Languages:** Arabic (Native), English (Fluent), German (Beginner), Spanish (Beginner), French (Beginner)
-
-## Get in Touch
-
-*   [LinkedIn](https://www.linkedin.com/in/emad-ali-emad-886647199/)
-*   [GitHub](https://github.com/EmadAliEmad)
-*   [Kaggle](https://www.kaggle.com/emad3li)
-*  [365 Profile](https://learn.365datascience.com/profile/emad-ali-emad/)
-*  [DataScience portfolio](https://www.datascienceportfol.io/emadaliemad375)
+<p align="center">Have a dataset or an idea? <a href="https://www.linkedin.com/in/emad-ali-emad-886647199/">Send it over on LinkedIn</a>.</p>
